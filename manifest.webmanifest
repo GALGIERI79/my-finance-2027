@@ -1,0 +1,9 @@
+{
+  "name": "My Finance 2027",
+  "short_name": "My Finance",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f5fa",
+  "theme_color": "#14213d",
+  "description": "Gestione completa delle finanze personali"
+}
