@@ -37,3 +37,13 @@ ATTENZIONE
 - Conserva backup periodici, specialmente prima di importazioni o ripristini.
 - Non inserire credenziali bancarie, PIN o numeri completi di carte.
 - I valori e i saldi sono tutti da inserire e verificare dall'utente.
+
+
+CONFIGURAZIONE SUPABASE GIA' INSERITA NELL'APP
+Project URL: https://scoradjgvaxffojgghiq.supabase.co
+La publishable key è configurata nel codice dell'app. È una chiave pubblica, non una secret key.
+
+IMPORTANTE: nel pannello Supabase apri Authentication > URL Configuration e imposta:
+Site URL: https://galgieri79.github.io/my-finance-2027/
+Redirect URL: https://galgieri79.github.io/my-finance-2027/
+Poi verifica che lo schema SQL includa i GRANT e le policy RLS per authenticated.

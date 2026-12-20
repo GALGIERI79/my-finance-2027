@@ -37,3 +37,16 @@ ATTENZIONE
 - Conserva backup periodici, specialmente prima di importazioni o ripristini.
 - Non inserire credenziali bancarie, PIN o numeri completi di carte.
 - I valori e i saldi sono tutti da inserire e verificare dall'utente.
+
+
+SINCRONIZZAZIONE CLOUD - VERSIONE COLLEGATA
+- L'app usa Supabase Auth per registrazione/accesso con email e password.
+- I dati vengono conservati nella tabella finance_data, con Row Level Security per isolare ogni account.
+- La chiave sb_publishable_ nel frontend è una chiave pubblica; non inserire mai secret key o service_role.
+- In Supabase > Authentication > URL Configuration imposta come Site URL:
+  https://galgieri79.github.io/my-finance-2027/
+  Aggiungi lo stesso indirizzo anche tra i Redirect URLs.
+- Per il primo accesso, crea l'account dall'app e conferma l'email se richiesto.
+- La sincronizzazione automatica avviene dopo le modifiche e l'app controlla aggiornamenti cloud ogni 20 secondi.
+- Se esistono dati locali e cloud, l'app chiede quale versione conservare: OK usa il cloud; Annulla carica i dati locali sul cloud.
+- Mantieni sempre un backup JSON periodico. La sincronizzazione non sostituisce un backup.
